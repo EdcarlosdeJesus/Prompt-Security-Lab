@@ -1,36 +1,49 @@
 # 🛡️ Prompt Security Lab | Technical Documentation
 
+### SentinelOne | AI Security | Blue Team
+
 ## 📌 Overview
 
 This directory contains technical documentation
-for hands-on Prompt Security experiments.
+for hands-on Prompt Security experiments
+using SentinelOne.
 
-The project focuses on identifying, analyzing,
-and understanding security risks associated
-with Large Language Model (LLM) applications.
+The project is based on the SentinelOne
+Prompt Security Implementation Engineer
+Learning Path - Partners.
+
+The documentation will cover practical
+implementation activities, security monitoring,
+configuration, and technical analysis.
 
 ---
 
-## 🎯 Documentation Objectives
+## 🎯 Project Objectives
 
-- Study Prompt Security fundamentals.
-- Analyze Prompt Injection risks.
-- Explore Indirect Prompt Injection.
-- Investigate sensitive data exposure.
-- Evaluate defensive security controls.
-- Document technical findings and evidence.
+- Develop practical Prompt Security skills.
+- Explore SentinelOne Prompt Security capabilities.
+- Document implementation and configuration.
+- Analyze security monitoring results.
+- Investigate security findings.
+- Record technical evidence and observations.
 
 ---
 
 ## 🔬 Laboratory Documentation
 
-| Lab | Security Focus | Status |
-|-----|----------------|--------|
-| 01 | Prompt Security Fundamentals | 📋 Planned |
-| 02 | Prompt Injection | 📋 Planned |
-| 03 | Indirect Prompt Injection | 📋 Planned |
-| 04 | Sensitive Data Exposure | 📋 Planned |
-| 05 | Prompt Defense & Mitigation | 📋 Planned |
+Practical laboratories will be documented
+as the training activities are completed.
+
+Each laboratory will include:
+
+1. Overview
+2. Objectives
+3. Environment
+4. Configuration
+5. Testing
+6. Results
+7. Security Analysis
+8. Conclusion
 
 ---
 
@@ -39,10 +52,10 @@ with Large Language Model (LLM) applications.
 All experiments will be conducted in
 controlled and authorized environments.
 
-Only synthetic data will be used.
+Only synthetic test data will be published.
 
-The project focuses on defensive AI Security,
-Blue Team practices, and responsible research.
+Confidential information, credentials,
+and API tokens will not be included.
 
 ---
 
