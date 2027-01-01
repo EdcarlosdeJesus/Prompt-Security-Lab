@@ -1,6 +1,6 @@
 # 🛡️ Prompt Security Lab
 
-### AI Security | LLM Security | Blue Team
+### Hands-on Prompt Security | SentinelOne | AI Security | Blue Team
 
 ## 📌 Overview
 
