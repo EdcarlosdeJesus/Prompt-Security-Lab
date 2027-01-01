@@ -26,11 +26,11 @@ with Large Language Model (LLM) applications.
 
 | Lab | Security Focus | Status |
 |-----|----------------|--------|
-| 01 | Prompt Security Fundamentals 
-| 02 | Prompt Injection 
-| 03 | Indirect Prompt Injection 
-| 04 | Sensitive Data Exposure  
-| 05 | Prompt Defense & Mitigation  
+| 01 | Prompt Security Fundamentals | 📋 Planned |
+| 02 | Prompt Injection | 📋 Planned |
+| 03 | Indirect Prompt Injection | 📋 Planned |
+| 04 | Sensitive Data Exposure | 📋 Planned |
+| 05 | Prompt Defense & Mitigation | 📋 Planned |
 
 ---
 
