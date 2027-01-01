@@ -29,24 +29,6 @@ configuration, and technical analysis.
 
 ---
 
-## 🔬 Laboratory Documentation
-
-Practical laboratories will be documented
-as the training activities are completed.
-
-Each laboratory will include:
-
-1. Overview
-2. Objectives
-3. Environment
-4. Configuration
-5. Testing
-6. Results
-7. Security Analysis
-8. Conclusion
-
----
-
 ## 🔒 Security Scope
 
 All experiments will be conducted in
