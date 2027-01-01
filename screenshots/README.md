@@ -43,26 +43,7 @@ laboratory activities are completed.
 
 ---
 
-## 🔒 Security & Privacy
-
-All screenshots must be reviewed before publication.
-
-The following information must not be exposed:
-
-- Real credentials or API tokens.
-- Personal or confidential information.
-- Internal infrastructure details.
-- Customer or organizational data.
-- Restricted training materials.
-
-Only authorized and sanitized evidence
-should be published.
-
----
-
 ## 📊 Project Status
 
 **In Development**
 
-Visual evidence will be added as
-Prompt Security laboratories are completed.
